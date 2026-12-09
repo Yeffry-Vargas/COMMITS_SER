@@ -1,4 +1,4 @@
-## ´Dia Lunes´
+## `Dia Lunes`
 
 ## Mi estilo de liderazgo
 
@@ -12,7 +12,7 @@ Durante la actividad de la torre de papel, nuestro líder nos orientó, escuchó
 Me comprometo a participar más, aportar ideas y apoyar a mis compañeros cuando trabajemos en equipo, incluso sin tener un cargo de líder.
 
 
-## ´Dia Miercoles´
+## `Dia Miercoles`
 
 ### Coevaluación y trabajo en equipo
 
