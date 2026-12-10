@@ -26,3 +26,22 @@ Debo mejorar mi participación, expresar mis ideas con más seguridad y organiza
 
 ### ¿Qué aprendí?
 Aprendí cómo funciona la metodología Scrum y la importancia de asignar roles para organizar mejor el trabajo y cumplir con los objetivos del equipo.
+
+## `Dia Jueves`
+
+## Comunicación asertiva
+
+### ¿Qué aprendí?
+Aprendí que la comunicación asertiva es importante para expresar nuestras ideas con claridad, escuchar a los demás y dar indicaciones de manera respetuosa.
+
+### ¿Cómo lo apliqué hoy?
+Durante la actividad con mi compañera, nos pusimos de espaldas y uno debía dar indicaciones mientras el otro realizaba un dibujo. Después cambiamos los roles. Esto nos permitió practicar la comunicación, la escucha y la claridad al transmitir instrucciones.
+
+### ¿A qué me comprometo?
+Me comprometo a comunicar mis ideas de forma más clara, escuchar con atención a mis compañeros y dar retroalimentación constructiva cuando trabajemos en equipo.
+
+### ¿Qué cambiaré en mi forma de comunicarme?
+
+**Con clientes:** Explicaré mis ideas de manera clara, escucharé sus necesidades y responderé con respeto.
+
+**Con compañeros:** Tendré más paciencia al dar indicaciones, escucharé sus opiniones y aceptaré las sugerencias para mejorar el trabajo en equipo.
