@@ -45,3 +45,28 @@ Me comprometo a comunicar mis ideas de forma más clara, escuchar con atención 
 **Con clientes:** Explicaré mis ideas de manera clara, escucharé sus necesidades y responderé con respeto.
 
 **Con compañeros:** Tendré más paciencia al dar indicaciones, escucharé sus opiniones y aceptaré las sugerencias para mejorar el trabajo en equipo.
+
+
+## `Dia Viernes`
+
+# Resolución de problemas en equipo
+
+## ¿Qué aprendí hoy?
+
+Aprendí que existen diferentes tipos de conflictos y que es importante identificarlos para poder solucionarlos mediante el diálogo, la comunicación y el respeto.
+
+## Tipos de conflictos
+
+1. **Conflicto de datos:** se presenta cuando hay información incompleta, mal interpretada o diferente.
+2. **Conflicto de intereses:** ocurre cuando las personas quieren cosas distintas.
+3. **Conflicto de valores:** sucede cuando chocan las creencias o principios.
+4. **Conflicto relacional:** se presenta cuando hay emociones involucradas o percepciones personales.
+5. **Conflicto estructural:** es provocado por recursos, políticas, roles o procesos.
+
+## ¿Cómo lo aplicaré en la etapa productiva?
+
+Lo aplicaré cuando trabaje en equipo, escuchando diferentes opiniones, respetando las ideas de los demás y buscando soluciones mediante la comunicación y el respeto.
+
+## Reflexión personal
+
+Aprendí que los conflictos pueden presentarse en cualquier equipo de trabajo, pero es importante mantener una buena comunicación, escuchar a los demás y buscar soluciones para evitar que los problemas afecten el trabajo en equipo.
