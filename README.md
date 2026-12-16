@@ -70,3 +70,13 @@ Lo aplicaré cuando trabaje en equipo, escuchando diferentes opiniones, respetan
 ## Reflexión personal
 
 Aprendí que los conflictos pueden presentarse en cualquier equipo de trabajo, pero es importante mantener una buena comunicación, escuchar a los demás y buscar soluciones para evitar que los problemas afecten el trabajo en equipo.
+
+## `Dia Lunes`
+
+## Inteligencia emocional
+
+## ¿Qué aprendí hoy?
+
+Aprendí que la inteligencia emocional es la capacidad de reconocer, comprender y gestionar nuestras propias emociones, así como identificar y comprender las emociones de las personas que nos rodean.
+
+También aprendí que no se trata de dejar de sentir emociones como el enojo, el miedo, la tristeza o la frustración, sino de reconocerlas y elegir una respuesta adecuada en lugar de reaccionar impulsivamente.
