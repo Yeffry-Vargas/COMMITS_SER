@@ -1,108 +1,156 @@
-## `Dia Lunes`
+# BITÁCORA DE APRENDIZAJE – CAMPUSLAND
 
-## Mi estilo de liderazgo
+## Introducción
 
-### ¿Qué aprendí?
-Aprendí que un buen líder no solo da órdenes, sino que también escucha las ideas de los demás y ayuda al equipo a trabajar unido.
+Este repositorio contiene el registro de las actividades y aprendizajes desarrollados durante las misiones de Campusland, enfocadas en fortalecer las habilidades personales y profesionales necesarias para la etapa productiva.
 
-### ¿Cómo lo apliqué hoy?
-Durante la actividad de la torre de papel, nuestro líder nos orientó, escuchó nuestras ideas y nos ayudó a organizarnos para construir la torre y conseguir puntos positivos.
+A través de cada misión se trabajaron competencias como la ética, el liderazgo, el trabajo en equipo, la comunicación, la resolución de problemas, la inteligencia emocional y la adaptabilidad.
 
-### ¿A qué me comprometo?
-Me comprometo a participar más, aportar ideas y apoyar a mis compañeros cuando trabajemos en equipo, incluso sin tener un cargo de líder.
+---
 
+## MISIÓN #1 – CÓDIGO LIMPIO
+**Fecha:**  Viernes 4 de diciembre  
+**Tema:** Ética y valores.
 
-## `Dia Miercoles`
+### Commit #1 – Compromisos éticos
 
-### Coevaluación y trabajo en equipo
+Durante mi etapa productiva me comprometo a actuar con responsabilidad, honestidad y respeto.
 
-### ¿Qué aporté a un equipo?
+Mis dos compromisos son:
 
-Aporté ideas para la creación del prototipo de la aplicación, participé en la organización de las propuestas y colaboré con mis compañeros para cumplir los requisitos de la actividad.
+1. **Responsabilidad:** Cumplir con las tareas y los tiempos establecidos, especialmente cuando tenga responsabilidades asignadas dentro de un proyecto. Esto se podrá comprobar mediante la entrega puntual de mis actividades.
 
-### ¿Qué debo mejorar?
+2. **Honestidad:** Reconocer mis errores y comunicar cualquier dificultad que se presente durante el desarrollo de mis actividades, buscando soluciones de manera transparente.
 
-Debo mejorar mi participación, expresar mis ideas con más seguridad y organizar mejor el tiempo para contribuir al trabajo del equipo.
+---
 
-### ¿Qué aprendí?
-Aprendí cómo funciona la metodología Scrum y la importancia de asignar roles para organizar mejor el trabajo y cumplir con los objetivos del equipo.
+## MISIÓN #2 – TECH LEAD POR UN DÍA
+**Fecha:** Lunes 7 de diciembre  
+**Tema:** Liderazgo.
 
-## `Dia Jueves`
+### Commit #2 – Liderar sin tener un cargo
 
-## Comunicación asertiva
+Durante mi etapa productiva podría presentarse una situación en la que el equipo tenga dificultades para organizarse o cumplir con una tarea.
 
-### ¿Qué aprendí?
-Aprendí que la comunicación asertiva es importante para expresar nuestras ideas con claridad, escuchar a los demás y dar indicaciones de manera respetuosa.
+En ese momento tomaría la iniciativa para proponer ideas, organizar las actividades y escuchar las opiniones de mis compañeros para encontrar una solución.
 
-### ¿Cómo lo apliqué hoy?
-Durante la actividad con mi compañera, nos pusimos de espaldas y uno debía dar indicaciones mientras el otro realizaba un dibujo. Después cambiamos los roles. Esto nos permitió practicar la comunicación, la escucha y la claridad al transmitir instrucciones.
+Aplicaría un liderazgo participativo, teniendo en cuenta las ideas del equipo y trabajando conjuntamente para alcanzar los objetivos.
 
-### ¿A qué me comprometo?
-Me comprometo a comunicar mis ideas de forma más clara, escuchar con atención a mis compañeros y dar retroalimentación constructiva cuando trabajemos en equipo.
+---
 
-### ¿Qué cambiaré en mi forma de comunicarme?
+## MISIÓN #3 – DAILY Y RETROSPECTIVA
+**Fecha:** Miércoles 9 de diciembre  
+**Tema:** Trabajo en equipo.
 
-**Con clientes:** Explicaré mis ideas de manera clara, escucharé sus necesidades y responderé con respeto.
+### Commit #3 – Coevaluación y trabajo en equipo
 
-**Con compañeros:** Tendré más paciencia al dar indicaciones, escucharé sus opiniones y aceptaré las sugerencias para mejorar el trabajo en equipo.
+Durante la actividad comprendí la importancia de colaborar, escuchar las ideas de los demás y cumplir con las responsabilidades asignadas.
 
+**¿Qué aporté al equipo?**
 
-## `Dia Viernes`
+Aporté ideas, disposición para colaborar y apoyo en el desarrollo de las actividades, procurando que el equipo pudiera alcanzar sus objetivos.
 
-# Resolución de problemas en equipo
+**¿Qué debo mejorar?**
 
-## ¿Qué aprendí hoy?
+Debo mejorar mi organización, participar con mayor seguridad y comunicar mis ideas de manera más clara para contribuir mejor al trabajo colectivo.
 
-Aprendí que existen diferentes tipos de conflictos y que es importante identificarlos para poder solucionarlos mediante el diálogo, la comunicación y el respeto.
+---
 
-## Tipos de conflictos
+## MISIÓN #4 – TRADUCIR CÓDIGO A PERSONAS
+**Fecha:** Jueves 10 de diciembre  
+**Tema:** Comunicación eficaz.
 
-1. **Conflicto de datos:** se presenta cuando hay información incompleta, mal interpretada o diferente.
-2. **Conflicto de intereses:** ocurre cuando las personas quieren cosas distintas.
-3. **Conflicto de valores:** sucede cuando chocan las creencias o principios.
-4. **Conflicto relacional:** se presenta cuando hay emociones involucradas o percepciones personales.
-5. **Conflicto estructural:** es provocado por recursos, políticas, roles o procesos.
+### Commit #4 – Mi comunicación profesional
 
-## ¿Cómo lo aplicaré en la etapa productiva?
+Durante mi etapa productiva quiero mejorar la manera en que me comunico con mis compañeros y clientes.
 
-Lo aplicaré cuando trabaje en equipo, escuchando diferentes opiniones, respetando las ideas de los demás y buscando soluciones mediante la comunicación y el respeto.
+Para lograrlo implementaré las siguientes acciones:
 
-## Reflexión personal
+- Explicar mis ideas de manera clara y sencilla.
+- Escuchar atentamente antes de responder.
+- Preguntar cuando tenga dudas sobre una tarea.
+- Mantener una comunicación respetuosa y asertiva.
+- Informar oportunamente sobre los avances y dificultades de mi trabajo.
 
-Aprendí que los conflictos pueden presentarse en cualquier equipo de trabajo, pero es importante mantener una buena comunicación, escuchar a los demás y buscar soluciones para evitar que los problemas afecten el trabajo en equipo.
+---
 
-## `Dia Lunes`
+## MISIÓN #5 – DEBUGGING DE LA VIDA REAL
+**Fecha:** Viernes 11 de diciembre  
+**Tema:** Resolución de problemas.
 
-## Inteligencia emocional
+### Commit #5 – Resolver para avanzar
 
-## ¿Qué aprendí hoy?
+**¿Qué aprendí?**
 
-Aprendí que la inteligencia emocional es la capacidad de reconocer, comprender y gestionar nuestras propias emociones, así como identificar y comprender las emociones de las personas que nos rodean.
+Aprendí que resolver problemas en equipo requiere comunicación, organización y colaboración. También comprendí que escuchar diferentes opiniones permite encontrar mejores soluciones y avanzar hacia un objetivo común.
 
-También aprendí que no se trata de dejar de sentir emociones como el enojo, el miedo, la tristeza o la frustración, sino de reconocerlas y elegir una respuesta adecuada en lugar de reaccionar impulsivamente.
-## ¿Por qué es importante?
+**¿Cómo lo aplicaré?**
 
-La inteligencia emocional nos ayuda a comprender cómo nos sentimos, controlar nuestras reacciones, relacionarnos mejor con otras personas y tomar mejores decisiones.
+Lo aplicaré durante mi etapa productiva analizando las dificultades antes de actuar, compartiendo ideas con mis compañeros y buscando soluciones en conjunto para cumplir con las tareas asignadas.
 
-## ¿Cómo lo aplicaré en la etapa productiva?
+---
 
-Lo aplicaré cuando tenga situaciones difíciles en el trabajo, manteniendo la calma, pensando antes de actuar, escuchando a mis compañeros y buscando soluciones de manera respetuosa.
+## MISIÓN #6 – EMOCIONES EN JUEGO: SIENTE, DECIDE Y ACTÚA
+**Fecha:** Lunes 14 de diciembre  
+**Tema:** Inteligencia emocional.
 
-## Reflexión personal
+### Commit #6 – Reconozco y gestiono mis emociones
 
-Aprendí que reconocer nuestras emociones es importante para mejorar tanto personal como profesionalmente. También comprendí que debemos aprender a manejar nuestras reacciones y entender cómo se sienten los demás para mantener una buena convivencia y trabajar mejor en equipo.
+Durante la actividad pude reflexionar sobre la importancia de reconocer mis emociones y controlar mis reacciones cuando se presentan situaciones difíciles.
 
+**Cuando me enfrento a una situación difícil, normalmente...**
 
-## `Dia Martes`
+Intento analizar lo que está sucediendo y buscar una manera de solucionar el problema.
 
-## Adaptabilidad y cambios del cliente
+**Mi reacción habitual es...**
 
-Durante esta actividad trabajamos en equipo para planear el desarrollo de una tienda en línea. Sin embargo, el cliente fue realizando diferentes cambios en la propuesta inicial, por lo que tuvimos que modificar nuestra planificación, reorganizar las tareas y buscar soluciones para adaptarnos a sus nuevas necesidades.
+En ocasiones puedo sentir frustración o preocupación cuando las cosas no salen como esperaba.
 
-Aprendimos que es importante mantener una buena comunicación, escuchar las ideas de los compañeros y tener flexibilidad cuando las condiciones de un proyecto cambian.
+**Una acción concreta que puedo implementar para gestionar mejor mis emociones es...**
 
-También comprendimos que los cambios no deben verse como obstáculos, sino como oportunidades para mejorar nuestro trabajo y encontrar nuevas soluciones.
+Tomarme un momento para pensar antes de reaccionar, mantener la calma y buscar una solución adecuada.
 
-## ¿Cómo lo aplicaré?
+---
 
-Lo aplicaré en futuros proyectos manteniendo una actitud abierta ante los cambios, organizando mejor las tareas y colaborando con mi equipo para alcanzar los objetivos, incluso cuando los planes iniciales deban modificarse.
+## MISIÓN #7 – CAMBIO DE REQUERIMIENTOS / MI VERSIÓN PROFESIONAL
+**Fecha:** Martes 15 de diciembre  
+**Tema:** Adaptabilidad y desarrollo profesional.
+
+### Commit #7 – Mi aprendizaje continuo
+
+En los próximos tres meses aprenderé **JavaScript**, con el propósito de fortalecer mis conocimientos de programación y mejorar mis habilidades para desarrollar páginas web.
+
+**¿Cómo lo haré?**
+
+- Estudiaré mediante cursos y tutoriales.
+- Practicaré los conceptos aprendidos.
+- Desarrollaré pequeños proyectos.
+- Dedicaré tiempo constantemente a mejorar mis conocimientos.
+
+### Commit #8 – Mi versión profesional
+
+Durante esta misión tuve la oportunidad de participar en una simulación de entrevista laboral para un cargo de desarrollador junior.
+
+Esta experiencia me permitió reconocer la importancia de las habilidades que he trabajado durante las misiones anteriores.
+
+Comprendí que para desarrollarme profesionalmente no solo necesito conocimientos técnicos, sino también responsabilidad, liderazgo, trabajo en equipo, comunicación, resolución de problemas, inteligencia emocional y adaptabilidad.
+
+Considero que estos aprendizajes serán fundamentales durante mi etapa productiva, ya que me ayudarán a afrontar nuevos retos, trabajar con otras personas y responder adecuadamente a las necesidades de un proyecto.
+
+---
+
+## GUÍA RAPIDA PARA VER LOS COMMITS
+
+Para consultar el historial de cambios y las actividades registradas en este proyecto desde GitHub, sigue estos pasos:
+
+### 1. Ingresar al repositorio
+Abre el repositorio en GitHub desde tu cuenta.
+
+### 2. Buscar la sección de commits
+En la página principal del repositorio, ubica el apartado **Commits**, que aparece cerca de la información de los archivos.
+
+### 3. Consultar el historial
+Haz clic en **Commits** para visualizar todos los registros realizados en el proyecto, organizados desde los más recientes hasta los más antiguos.
+
+### 4. Revisar un commit
+Selecciona el commit que deseas consultar. Allí podrás observar su descripción, fecha y los cambios realizados en los archivos.
