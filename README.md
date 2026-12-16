@@ -91,3 +91,18 @@ Lo aplicaré cuando tenga situaciones difíciles en el trabajo, manteniendo la c
 ## Reflexión personal
 
 Aprendí que reconocer nuestras emociones es importante para mejorar tanto personal como profesionalmente. También comprendí que debemos aprender a manejar nuestras reacciones y entender cómo se sienten los demás para mantener una buena convivencia y trabajar mejor en equipo.
+
+
+## `Dia Martes`
+
+## Adaptabilidad y cambios del cliente
+
+Durante esta actividad trabajamos en equipo para planear el desarrollo de una tienda en línea. Sin embargo, el cliente fue realizando diferentes cambios en la propuesta inicial, por lo que tuvimos que modificar nuestra planificación, reorganizar las tareas y buscar soluciones para adaptarnos a sus nuevas necesidades.
+
+Aprendimos que es importante mantener una buena comunicación, escuchar las ideas de los compañeros y tener flexibilidad cuando las condiciones de un proyecto cambian.
+
+También comprendimos que los cambios no deben verse como obstáculos, sino como oportunidades para mejorar nuestro trabajo y encontrar nuevas soluciones.
+
+## ¿Cómo lo aplicaré?
+
+Lo aplicaré en futuros proyectos manteniendo una actitud abierta ante los cambios, organizando mejor las tareas y colaborando con mi equipo para alcanzar los objetivos, incluso cuando los planes iniciales deban modificarse.
