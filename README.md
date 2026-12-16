@@ -80,3 +80,14 @@ Aprendí que los conflictos pueden presentarse en cualquier equipo de trabajo, p
 Aprendí que la inteligencia emocional es la capacidad de reconocer, comprender y gestionar nuestras propias emociones, así como identificar y comprender las emociones de las personas que nos rodean.
 
 También aprendí que no se trata de dejar de sentir emociones como el enojo, el miedo, la tristeza o la frustración, sino de reconocerlas y elegir una respuesta adecuada en lugar de reaccionar impulsivamente.
+## ¿Por qué es importante?
+
+La inteligencia emocional nos ayuda a comprender cómo nos sentimos, controlar nuestras reacciones, relacionarnos mejor con otras personas y tomar mejores decisiones.
+
+## ¿Cómo lo aplicaré en la etapa productiva?
+
+Lo aplicaré cuando tenga situaciones difíciles en el trabajo, manteniendo la calma, pensando antes de actuar, escuchando a mis compañeros y buscando soluciones de manera respetuosa.
+
+## Reflexión personal
+
+Aprendí que reconocer nuestras emociones es importante para mejorar tanto personal como profesionalmente. También comprendí que debemos aprender a manejar nuestras reacciones y entender cómo se sienten los demás para mantener una buena convivencia y trabajar mejor en equipo.
